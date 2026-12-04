@@ -43,7 +43,6 @@ namespace WinQu
 
 			this.Invoke( () =>
 			{
-				OsdFont.Dispose();
 				this.Close();
 			} );
 		}

@@ -294,7 +294,7 @@ namespace WinQu
 				}
 				o.OsdForeColor = txtColor;
 				o.BackColor = backColor;
-				o.Closed += (_, _) => finished?.Invoke();
+				o.FormClosed += (_, _) => finished?.Invoke();
 				o.ShowOSD();
 			} );
 		}
